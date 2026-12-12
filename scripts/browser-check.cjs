@@ -8,6 +8,7 @@ const types={'.html':'text/html','.js':'text/javascript','.css':'text/css','.wof
  await new Promise(r=>server.listen(0,'127.0.0.1',r));const base='http://127.0.0.1:'+server.address().port;
  const browser=await chromium.launch({channel:'msedge',headless:true});
  try{
+ const sheetName=process.argv.includes('--handwritten')?'formula-sheet-handwritten':'formula-sheet';
  const page=await browser.newPage({viewport:{width:1440,height:1000}});const errors=[];page.on('pageerror',e=>errors.push(e.message));
  await page.goto(base);await page.evaluate(()=>document.fonts.ready);
  assert.equal(await page.locator('.lecture').count(),9);assert.equal(await page.locator('#exercise-list details').count(),20);assert.equal(await page.locator('#exercise-list .answer').count(),97);assert.equal(await page.locator('.dep-card').count(),9);assert.equal(await page.locator('.math-error').count(),0);
@@ -49,14 +50,14 @@ const types={'.html':'text/html','.js':'text/javascript','.css':'text/css','.wof
  await page.locator('#payoff-form [name=strategy]').selectOption('straddle');await page.locator('#payoff-form button').click();assert.equal(await page.locator('#payoff-chart path').count(),2);
  await page.locator('#brownian-form [name=rho]').fill('-1');await page.locator('#brownian-form button').click();assert.equal(await page.locator('#brownian-chart path').count(),2);
  for(const width of [390,320]){await page.setViewportSize({width,height:844});await page.goto(base);await page.evaluate(()=>document.fonts.ready);assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),'mobile overflow at '+width);if(width===390)await page.screenshot({path:path.join(root,'test-results/home-mobile.png')});}
- await page.setViewportSize({width:1100,height:1200});await page.goto(base+'/formula-sheet.html');await page.evaluate(()=>document.fonts.ready);assert.equal(await page.locator('.math-error').count(),0);
+ await page.setViewportSize({width:1100,height:1200});await page.goto(base+'/'+sheetName+'.html');await page.evaluate(()=>document.fonts.ready);assert.equal(await page.locator('.math-error').count(),0);
  const layout=await page.evaluate(()=>Array.from(document.querySelectorAll('.sheet')).map(s=>({id:s.id,height:s.getBoundingClientRect().height,columns:Array.from(s.querySelectorAll('.column')).map(c=>({bottom:c.getBoundingClientRect().bottom-s.getBoundingClientRect().top,contentBottom:c.lastElementChild.getBoundingClientRect().bottom-s.getBoundingClientRect().top,scroll:c.scrollWidth,width:c.clientWidth}))})));
  fs.writeFileSync(path.join(root,'test-results/sheet-layout.json'),JSON.stringify(layout,null,2));console.log(JSON.stringify(layout));
  for(const s of layout)for(const c of s.columns){assert.ok(c.bottom<s.height-8,'Page overflow '+s.id);assert.ok(c.scroll<=c.width+1,'Column overflow '+s.id);}
  for(const c of layout.find(s=>s.id==='side-2').columns)assert.ok(c.contentBottom<=528,'Keep bottom half of page two blank');
- const sourceMath=(fs.readFileSync(path.join(root,'formula-sheet.html'),'utf8').match(/\$\$[\s\S]+?\$\$|\$[^$\n]+?\$/g)||[]).length;
+ const sourceMath=(fs.readFileSync(path.join(root,sheetName+'.html'),'utf8').match(/\$\$[\s\S]+?\$\$|\$[^$\n]+?\$/g)||[]).length;
  assert.equal(await page.locator('.math-inline,.math-display').count(),sourceMath,'Missing sheet formulas');
- if(!process.argv.includes('--no-pdf'))await page.pdf({path:path.join(root,'downloads/FM9578A-formula-sheet.pdf'),preferCSSPageSize:true,printBackground:true,displayHeaderFooter:false});
+ if(!process.argv.includes('--no-pdf'))await page.pdf({path:path.join(root,'downloads/FM9578A-'+sheetName+'.pdf'),preferCSSPageSize:true,printBackground:true,displayHeaderFooter:false});
  await page.screenshot({path:path.join(root,'test-results/sheet-screen.png'),fullPage:true});
  assert.deepEqual(errors,[]);console.log('PASS browser: content counts, math, graphs, progress, search, tools, responsive and sheet bounds.');
  }finally{await browser.close();server.close();}
