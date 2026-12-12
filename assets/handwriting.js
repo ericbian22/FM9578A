@@ -21,10 +21,10 @@ document.addEventListener('DOMContentLoaded',()=>{
     const group=document.createElement('span');group.className='pen-word';
     for(const char of word){
      const glyph=document.createElement('span');glyph.className='pen-letter';glyph.textContent=char;
-     glyph.style.setProperty('--pen-font',`StudyPen${1+Math.floor(random()*5)}`);
-     const y=(random()-.5)*(isMath?.025:.055),angle=(random()-.5)*(isMath?3:5.5),scale=.97+random()*.06;
+     glyph.style.setProperty('--pen-font','PersonalStudyPen');
+     const y=(random()-.5)*(isMath?.012:.025),angle=(random()-.5)*(isMath?1.2:2),scale=.99+random()*.02;
      glyph.style.transform=`translateY(${y.toFixed(3)}em) rotate(${angle.toFixed(2)}deg) scaleX(${scale.toFixed(3)})`;
-     glyph.style.opacity=(.94+random()*.06).toFixed(2);
+     glyph.style.opacity=(.96+random()*.04).toFixed(2);
      group.append(glyph);
     }
     fragment.append(group);

@@ -31,3 +31,11 @@ mark{background:#fff2b5;border-radius:2px 5px 3px 1px}
 .column h2{border-bottom:0;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 5' preserveAspectRatio='none'%3E%3Cpath d='M1 3 Q46 1 97 3 T199 2' fill='none' stroke='%234d6a92' stroke-width='.8' stroke-linecap='round'/%3E%3C/svg%3E");background-position:left bottom;background-size:100% 4px;background-repeat:no-repeat;padding-bottom:3px}
 .column th{border-bottom-color:#9aa9ba}.column td{border-bottom-color:#e3e7ed}
 mark{background:#fff0ad;border-radius:2px 5px 1px 3px;padding:0 1px}
+
+/* Personal sample: thin black ink, upright compact writing, quiet rules. */
+@font-face{font-family:PersonalStudyPen;src:url('fonts/PersonalStudyPen.ttf') format('truetype');font-weight:400;font-display:block}
+.sheet{color:#202020}
+.column h2{background:none;border-bottom:.6px solid #666;font-weight:400}
+.column p:nth-of-type(3n),.column p:nth-of-type(3n+1){transform:none}
+.sheet>header{border-bottom-color:#777}
+.column th{border-bottom-color:#999}.column td{border-bottom-color:#e8e8e8}
