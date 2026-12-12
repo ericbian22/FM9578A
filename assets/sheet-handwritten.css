@@ -33,7 +33,7 @@ mark{background:#fff2b5;border-radius:2px 5px 3px 1px}
 mark{background:#fff0ad;border-radius:2px 5px 1px 3px;padding:0 1px}
 
 /* Personal sample: thin black ink, upright compact writing, quiet rules. */
-@font-face{font-family:PersonalStudyPen;src:url('fonts/PersonalStudyPen.ttf?v=personal2') format('truetype');font-weight:400;font-display:block}
+@font-face{font-family:PersonalStudyPen;src:url('fonts/PersonalStudyPen.ttf?v=personal3') format('truetype');font-weight:400;font-display:block}
 .sheet{color:#202020}
 .column h2{background:none;border-bottom:.6px solid #666;font-weight:400}
 .column p:nth-of-type(3n),.column p:nth-of-type(3n+1){transform:none}

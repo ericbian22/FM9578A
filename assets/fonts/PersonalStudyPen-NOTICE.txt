@@ -1,1 +1,1 @@
-PersonalStudyPen combines 49 character outlines traced from two user-supplied handwriting samples with Mynerve fallback outlines. The source PDF is not distributed. Mynerve copyright and OFL terms are preserved in Mynerve-OFL.txt and the font metadata.
+PersonalStudyPen combines 58 character outlines traced from two user-supplied handwriting samples with Mynerve fallback outlines. The source PDF is not distributed. Mynerve copyright and OFL terms are preserved in Mynerve-OFL.txt and the font metadata.

@@ -37,5 +37,16 @@ document.addEventListener('DOMContentLoaded',()=>{
    svg.style.transform='skewX(-1deg)';
    svg.style.transformOrigin='left bottom';
   });
+  sheet.querySelectorAll('header,h2,th,td').forEach(rule=>{
+   const faint=rule.tagName==='TD';
+   const y1=(1.6+random()*.7).toFixed(2),y2=(1.5+random()).toFixed(2);
+   const curve=(1.1+random()*1.4).toFixed(2);
+   const svg=`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 4" preserveAspectRatio="none"><path d="M.6 ${y1} Q52 ${curve} 103 ${y2} T199.4 ${y1}" fill="none" stroke="${faint?'#d5d5d5':'#666'}" stroke-width="${faint?.45:.65}" stroke-linecap="round"/></svg>`;
+   rule.style.borderBottomColor='transparent';
+   rule.style.backgroundImage=`url("data:image/svg+xml,${encodeURIComponent(svg)}")`;
+   rule.style.backgroundRepeat='no-repeat';
+   rule.style.backgroundPosition='left bottom';
+   rule.style.backgroundSize='100% 4px';
+  });
  });
 });
