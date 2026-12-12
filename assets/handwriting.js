@@ -9,17 +9,19 @@ document.addEventListener('DOMContentLoaded',()=>{
   while(walker.nextNode()){
    const n=walker.currentNode,p=n.parentElement;
    if(!n.textContent.trim()||p.closest('.katex-mathml,script,style'))continue;
-   if(p.closest('.katex')&&!p.matches('.mathnormal,.mathit,.mord'))continue;
+   if(p.closest('.katex')&&p.closest('svg'))continue;
    nodes.push(n);
   }
   nodes.forEach(n=>{
+   const isMath=!!n.parentElement.closest('.katex');
+   if(isMath)n.parentElement.classList.add('pen-math-glyph');
    const fragment=document.createDocumentFragment();
    n.textContent.split(/(\s+)/).forEach(word=>{
     if(!word.trim()){fragment.append(document.createTextNode(word));return;}
     const group=document.createElement('span');group.className='pen-word';
     for(const char of word){
      const glyph=document.createElement('span');glyph.className='pen-letter';glyph.textContent=char;
-     const y=(random()-.5)*.055,angle=(random()-.5)*5.5,scale=.96+random()*.08;
+     const y=(random()-.5)*(isMath?.025:.055),angle=(random()-.5)*(isMath?3:5.5),scale=.97+random()*.06;
      glyph.style.transform=`translateY(${y.toFixed(3)}em) rotate(${angle.toFixed(2)}deg) scaleX(${scale.toFixed(3)})`;
      glyph.style.opacity=(.87+random()*.13).toFixed(2);
      group.append(glyph);
@@ -29,5 +31,10 @@ document.addEventListener('DOMContentLoaded',()=>{
    n.replaceWith(fragment);
   });
   if(sheet.textContent!==originalText)throw new Error('Handwriting must preserve every character');
+  sheet.querySelectorAll('.sqrt svg').forEach(svg=>{
+   // Slightly soften the rigid radical stroke without changing its extent.
+   svg.style.transform='skewX(-1deg)';
+   svg.style.transformOrigin='left bottom';
+  });
  });
 });
