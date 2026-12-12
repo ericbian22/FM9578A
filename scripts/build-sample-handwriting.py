@@ -14,7 +14,8 @@ from shapely.geometry.polygon import orient
 from fontTools.ttLib import TTFont
 from fontTools.pens.ttGlyphPen import TTGlyphPen
 
-drawings=pymupdf.open(sys.argv[1])[0].get_drawings()
+sources=[pymupdf.open(path)[0].get_drawings() for path in sys.argv[1:]]
+drawings=sources[0]
 # Each entry was visually checked against the sample, including multi-stroke letters.
 mapping={'I':[1], 'n':[2], 't':[3,4], 'e':[6], 's':[7], 'p':[10],
  'o':[19], 'i':[23,24], 'm':[32], 'd':[55],
@@ -23,9 +24,21 @@ mapping={'I':[1], 'n':[2], 't':[3,4], 'e':[6], 's':[7], 'p':[10],
  '0':[167], '1':[20], '2':[409], '+':[21,22], '=':[25,26],
  '(':[27], ')':[38], '-':[31], '−':[31],
  'δ':[118], 'μ':[378], 'σ':[408], 'ρ':[466], 'Δ':[597]}
+records={char:(0,indices) for char,indices in mapping.items()}
+if len(sources)>1:
+    additional={'N':[1863,1864,1865], 'l':[1874], 'v':[1877], 'b':[2367],
+                'g':[2515], 'f':[2472,2473], 'y':[3243], 'S':[1889], 'L':[3316],
+                '3':[3341], '7':[3344], 'β':[1898], '∂':[2573],
+                'Σ':[3219,3220], '∑':[3219,3220]}
+    records.update({char:(1,indices) for char,indices in additional.items()})
 font=TTFont(root/'assets/fonts/Mynerve-Regular.ttf')
 cmap=font.getBestCmap();glyf=font['glyf']
-for char,indices in mapping.items():
+for char,(source_index,indices) in records.items():
+    drawings=sources[source_index]
+    bounds=pymupdf.Rect(drawings[indices[0]]['rect'])
+    for index in indices[1:]:bounds |= drawings[index]['rect']
+    # Tiny source superscripts must not become heavy digits after enlargement.
+    cap=bounds.height*(.085 if char.isdigit() else .10) if char.isalnum() else float('inf')
     pieces=[]
     for index in indices:
         d=drawings[index]
@@ -38,7 +51,7 @@ for char,indices in mapping.items():
                                 q**3*a.y+3*q*q*t*b.y+3*q*t*t*c.y+t**3*z.y))
             elif item[0]=='l':pts=[tuple(item[1]),tuple(item[2])]
             else:continue
-            pieces.append(LineString(pts).buffer(d['width']/2,quad_segs=5))
+            pieces.append(LineString(pts).buffer(min(d['width'],cap)/2,quad_segs=5))
     shape=unary_union(pieces).simplify(.008,preserve_topology=True)
     name=cmap[ord(char)];old=glyf[name];old.recalcBounds(glyf)
     x0,y0,x1,y1=shape.bounds
@@ -60,4 +73,4 @@ for record in font['name'].names:
     if record.nameID in (1,2,3,4,6,16,17):
         record.string=('Regular' if record.nameID in (2,17) else 'PersonalStudyPen').encode(record.getEncoding())
 font.save(root/'assets/fonts/PersonalStudyPen.ttf')
-print(f'Built font with {len(mapping)} verified sample characters; remaining characters use fallback outlines.')
+print(f'Built font with {len(records)} verified sample characters; remaining characters use fallback outlines.')

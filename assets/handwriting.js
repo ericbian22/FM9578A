@@ -20,7 +20,7 @@ document.addEventListener('DOMContentLoaded',()=>{
     if(!word.trim()){fragment.append(document.createTextNode(word));return;}
     const group=document.createElement('span');group.className='pen-word';
     for(const char of word){
-     const glyph=document.createElement('span');glyph.className='pen-letter';glyph.textContent=char;
+     const glyph=document.createElement('span');glyph.className='pen-letter'+(/[0-9]/.test(char)?' pen-digit':'');glyph.textContent=char;
      glyph.style.setProperty('--pen-font','PersonalStudyPen');
      const y=(random()-.5)*(isMath?.012:.025),angle=(random()-.5)*(isMath?1.2:2),scale=.99+random()*.02;
      glyph.style.transform=`translateY(${y.toFixed(3)}em) rotate(${angle.toFixed(2)}deg) scaleX(${scale.toFixed(3)})`;
