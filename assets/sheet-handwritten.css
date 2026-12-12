@@ -19,3 +19,15 @@ mark{background:#fff2b5;border-radius:2px 5px 3px 1px}
 .sheet .katex .sqrt svg{overflow:visible}
 
 .column{padding-right:3px}
+
+/* Alternate outlines retain the same symbol identities and advance widths. */
+@font-face{font-family:StudyPen1;src:url('fonts/StudyPen1.ttf') format('truetype');font-weight:400;font-display:block}
+@font-face{font-family:StudyPen2;src:url('fonts/StudyPen2.ttf') format('truetype');font-weight:400;font-display:block}
+@font-face{font-family:StudyPen3;src:url('fonts/StudyPen3.ttf') format('truetype');font-weight:400;font-display:block}
+@font-face{font-family:StudyPen4;src:url('fonts/StudyPen4.ttf') format('truetype');font-weight:400;font-display:block}
+@font-face{font-family:StudyPen5;src:url('fonts/StudyPen5.ttf') format('truetype');font-weight:400;font-display:block}
+.sheet .pen-letter,.sheet .katex .pen-letter{font-family:var(--pen-font,Mynerve),Mynerve,KaTeX_Main,serif!important}
+.sheet{color:#193653}
+.column h2{border-bottom:0;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 5' preserveAspectRatio='none'%3E%3Cpath d='M1 3 Q46 1 97 3 T199 2' fill='none' stroke='%234d6a92' stroke-width='.8' stroke-linecap='round'/%3E%3C/svg%3E");background-position:left bottom;background-size:100% 4px;background-repeat:no-repeat;padding-bottom:3px}
+.column th{border-bottom-color:#9aa9ba}.column td{border-bottom-color:#e3e7ed}
+mark{background:#fff0ad;border-radius:2px 5px 1px 3px;padding:0 1px}
