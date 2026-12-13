@@ -19,6 +19,7 @@ document.addEventListener('DOMContentLoaded',()=>{
   });
  });
  sheet.querySelectorAll('.pen-letter').forEach(glyph=>{
+  if(!glyph.closest('.katex')&&/^[near]$/.test(glyph.textContent)&&rand()<.45)glyph.style.setProperty('--final-pen','PersonalFinalAlternate');
   const precise=glyph.classList.contains('pen-digit')||glyph.closest('.msupsub');
   const factor=precise?0:glyph.closest('.katex')?.35:.65;
   glyph.style.opacity='1';

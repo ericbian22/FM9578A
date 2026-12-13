@@ -1,4 +1,7 @@
 /* Separate final edition: one Letter side, no blank reverse or hidden overflow. */
+@font-face{font-family:PersonalFinalPen;src:url('fonts/PersonalFinalPen.ttf?v=final4') format('truetype');font-weight:400;font-display:block}
+@font-face{font-family:PersonalFinalAlternate;src:url('fonts/PersonalFinalAlternate.ttf?v=final4') format('truetype');font-weight:400;font-display:block}
+#final-sheet .pen-letter,#final-sheet .katex .pen-letter{font-family:var(--final-pen,PersonalFinalPen),PersonalStudyPen,KaTeX_Main,serif!important}
 #final-sheet{padding:.17in .18in;font-family:PersonalStudyPen,Mynerve,cursive;color:#505050}
 #final-sheet .column{font-size:9.1px;line-height:1.16;padding-right:0}
 #final-sheet .columns{gap:9px}

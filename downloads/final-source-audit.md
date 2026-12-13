@@ -87,3 +87,6 @@ Final-only handwriting changes: slightly stronger letter slants and prose-word b
 
 
 Handwriting refinement: paragraph-consistent slant and smooth word baselines replace independent letter jitter. Digits and superscripts keep a stable baseline, angle and width. Graphite is slightly stronger (#505050) for small-print contrast; content and font size are unchanged.
+
+
+Final font refinement: corrected the width proportions of 37 sampled Latin letters toward the original handwriting, within legibility bounds. Added four genuine alternate n/e/a/r forms from the word Nonlinear in the second sample. Alternates are used only in prose. Unicode mappings and all advance widths remain unchanged; no formula or text content changed. The original handwriting fonts and earlier editions remain intact.

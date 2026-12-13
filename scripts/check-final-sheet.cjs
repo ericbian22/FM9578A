@@ -20,6 +20,8 @@ const {chromium}=require(path.join(os.homedir(),'.cache/codex-runtimes/codex-pri
  const pen=await page.evaluate(()=>({marks:[...document.querySelectorAll('#final-sheet mark')].map(m=>m.style.backgroundImage),indents:[...document.querySelectorAll('#final-sheet p')].filter(p=>p.style.textIndent==='1.8px').length}));
  assert.ok(pen.marks.length>20&&pen.marks.every(x=>x.startsWith('url(')),'Every highlight uses a pen stroke');
  assert.equal(new Set(pen.marks).size,pen.marks.length,'Individual highlight strokes');assert.ok(pen.indents>0,'Occasional indents');
+ assert.ok(await page.evaluate(()=>document.fonts.check('9px PersonalFinalPen')&&document.fonts.check('9px PersonalFinalAlternate')),'Both personal font variants loaded');
+ assert.ok(await page.locator('#final-sheet .pen-letter').evaluateAll(ns=>ns.some(n=>n.style.getPropertyValue('--final-pen')==='PersonalFinalAlternate')),'Genuine alternate letters used');
  const audit=JSON.parse(fs.readFileSync(path.join(root,'downloads/final-page-audit.json'),'utf8'));
  assert.equal(audit.sources.reduce((n,s)=>n+s.pages.length,0),202);
  console.log('PASS: single-sided layout, 16 sourced sections, every formula rendered, no clipping or code blocks.');

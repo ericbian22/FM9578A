@@ -1,0 +1,3 @@
+PersonalStudyPen combines 58 character outlines traced from two user-supplied handwriting samples with Mynerve fallback outlines. The source PDF is not distributed. Mynerve copyright and OFL terms are preserved in Mynerve-OFL.txt and the font metadata.
+
+PersonalFinalPen and PersonalFinalAlternate are derivatives for the final edition. Latin glyph widths are refined from the original samples; Alternate includes n/e/a/r at sample-2 stroke indices 1869–1872. Original sample PDFs are not distributed. Mynerve fallback remains under its bundled OFL license.
