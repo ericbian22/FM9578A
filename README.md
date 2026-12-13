@@ -44,3 +44,10 @@ GitHub Actions verifies content and numerical models, packages only the site/ass
 The formula sheet uses the locally bundled Kalam handwriting font for prose and mathematical lettering, with mathematical symbol fallbacks for legibility. Its SIL Open Font License is in assets/fonts/OFL-Kalam.txt.
 
 KaTeX is bundled locally; its license is in assets/katex/LICENSE. No remote fonts, analytics or account are required.
+
+
+## Final exam: one-sided edition
+
+The separate [final sheet](formula-sheet-final.html) covers the supplied Lectures 10–16 and gives method references for all 10 mock questions (34 subparts). It uses the personal handwriting font in graphite gray, with labeled formulas and no programming pseudocode. [Download the single-sided Letter PDF](downloads/FM9578A-final-one-side.pdf) and [check formula provenance and coverage](downloads/final-source-audit.md). Existing course sheets remain unchanged.
+
+Verify and regenerate locally with `node scripts/check-final-sheet.cjs`; this checks rendered math and column bounds and exports the PDF.

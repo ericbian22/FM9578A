@@ -1,0 +1,12 @@
+/* Separate final edition: one Letter side, no blank reverse or hidden overflow. */
+#final-sheet{padding:.17in .18in;font-family:PersonalStudyPen,Mynerve,cursive;color:#545454}
+#final-sheet .column{font-size:9.1px;line-height:1.16;padding-right:0}
+#final-sheet .columns{gap:9px}
+#final-sheet .column h2{font-size:9.6px;line-height:1.12;margin:4px 0 2px;padding:0 0 2px}
+#final-sheet .column p{margin:2px 0}
+#final-sheet .column section{margin-bottom:4px}
+#final-sheet .tiny{font-size:7.6px;line-height:1.1}
+#final-sheet>header{font-size:10px;margin-bottom:3px;padding-bottom:3px}
+#final-sheet>header span{font-size:8px}
+#final-sheet .katex{font-size:1em!important}
+@media print{#final-sheet{break-after:auto;page-break-after:auto}}
