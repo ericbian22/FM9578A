@@ -9,15 +9,23 @@ document.addEventListener('DOMContentLoaded',()=>{
   mark.style.backgroundImage=`url("data:image/svg+xml,${encodeURIComponent(svg)}")`;
   mark.style.backgroundSize='100% 100%';mark.style.backgroundRepeat='no-repeat';
  });
- // Small word-level variations preserve character shapes, line height and numerals.
- sheet.querySelectorAll('p .pen-word').forEach(word=>{
-  if(word.closest('.katex')||/[0-9]/.test(word.textContent))return;
-  word.style.display='inline-block';
-  word.style.transform=`translateY(${((rand()-.5)*.0455).toFixed(3)}em) skewX(${((rand()-.5)*1.43).toFixed(2)}deg)`;
+ // A shared writing direction within each paragraph avoids independently jittery letters.
+ sheet.querySelectorAll('.column p').forEach(p=>{
+  const slant=(rand()-.5)*1.4,phase=rand()*Math.PI*2;
+  [...p.querySelectorAll('.pen-word')].filter(w=>!w.closest('.katex')).forEach((word,i)=>{
+   word.style.display='inline-block';
+   word.style.transform=`translateY(${(.015*Math.sin(phase+i*.55)).toFixed(3)}em) skewX(${(slant+(rand()-.5)*.45).toFixed(2)}deg)`;
+   word.style.opacity=(.97+rand()*.03).toFixed(3);
+  });
  });
  sheet.querySelectorAll('.pen-letter').forEach(glyph=>{
-  if(glyph.classList.contains('pen-digit')||glyph.closest('.msupsub'))return;
-  glyph.style.transform=glyph.style.transform.replace(/rotate\(([-\d.]+)deg\)/,(_,a)=>`rotate(${(Number(a)*1.3).toFixed(3)}deg)`);
+  const precise=glyph.classList.contains('pen-digit')||glyph.closest('.msupsub');
+  const factor=precise?0:glyph.closest('.katex')?.35:.65;
+  glyph.style.opacity='1';
+  glyph.style.transform=glyph.style.transform
+   .replace(/rotate\(([-\d.]+)deg\)/,(_,a)=>`rotate(${(Number(a)*factor).toFixed(3)}deg)`)
+   .replace(/translateY\(([-\d.]+)em\)/,(_,a)=>`translateY(${(Number(a)*factor).toFixed(4)}em)`)
+   .replace(/scaleX\([\d.]+\)/,'scaleX(1)');
  });
  // Occasional small indents and spacing differences, within the column gutters.
  sheet.querySelectorAll('.column p').forEach((p,index)=>{

@@ -1,5 +1,5 @@
 /* Separate final edition: one Letter side, no blank reverse or hidden overflow. */
-#final-sheet{padding:.17in .18in;font-family:PersonalStudyPen,Mynerve,cursive;color:#545454}
+#final-sheet{padding:.17in .18in;font-family:PersonalStudyPen,Mynerve,cursive;color:#505050}
 #final-sheet .column{font-size:9.1px;line-height:1.16;padding-right:0}
 #final-sheet .columns{gap:9px}
 #final-sheet .column h2{font-size:9.6px;line-height:1.12;margin:4px 0 2px;padding:0 0 2px}

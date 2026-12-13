@@ -2,7 +2,7 @@
 
 ## Scope and sources
 
-One US Letter page (8.5 × 11 inches), single-sided, using the established personal handwriting font in medium graphite gray (#545454), including mathematical symbols. The prior two-page course sheets are preserved separately. This edition summarizes the new final-exam material, not Lectures 1–9. Print the PDF at 100% on Letter paper, single-sided.
+One US Letter page (8.5 × 11 inches), single-sided, using the established personal handwriting font in medium graphite gray (#505050), including mathematical symbols. The prior two-page course sheets are preserved separately. This edition summarizes the new final-exam material, not Lectures 1–9. Print the PDF at 100% on Letter paper, single-sided.
 
 Only the supplied course documents were used for mathematical content; no online formula sources were consulted:
 
@@ -84,3 +84,6 @@ Added or made explicit: normal standardization; MGF derivatives; the substituted
 The PDF is checked as one 612 × 792 point Letter page, with no horizontal formula overflow, missing math renderings or clipped column ends. A rendered print proof is inspected at full-page and enlarged scales. This is a dense, small-print sheet: digital proofing cannot guarantee the output of a particular printer or individual visual comfort. Print at actual size / 100%; avoid shrink-to-fit.
 
 Final-only handwriting changes: slightly stronger letter slants and prose-word baseline variation; steady digits, subscripts and fraction bars; occasional small first-line indents and paragraph offsets; translucent marker strokes with uneven ends, height and overlaps. These are deterministic so the website and PDF match. They do not alter notation or mathematical layout.
+
+
+Handwriting refinement: paragraph-consistent slant and smooth word baselines replace independent letter jitter. Digits and superscripts keep a stable baseline, angle and width. Graphite is slightly stronger (#505050) for small-print contrast; content and font size are unchanged.

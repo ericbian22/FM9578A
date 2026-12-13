@@ -12,7 +12,7 @@ const {chromium}=require(path.join(os.homedir(),'.cache/codex-runtimes/codex-pri
  await page.screenshot({path:path.join(root,'test-results/final-sheet-screen.png'),fullPage:true});
  await page.pdf({path:path.join(root,'downloads/FM9578A-final-one-side.pdf'),preferCSSPageSize:true,printBackground:true,displayHeaderFooter:false});
  assert.deepEqual(errors,[]);assert.equal(report.pages,1);assert.equal(report.mathErrors,0);assert.deepEqual(report.wide,[]);
- assert.equal(await page.locator('.sheet').evaluate(n=>getComputedStyle(n).color),'rgb(84, 84, 84)','Graphite gray text and inherited math');
+ assert.equal(await page.locator('.sheet').evaluate(n=>getComputedStyle(n).color),'rgb(80, 80, 80)','Graphite gray text and inherited math');
  for(const c of report.columns){assert.ok(c.bottom<report.height-12,'Vertical overflow');assert.ok(c.scroll<=c.width+1,'Horizontal overflow');}
  const raw=fs.readFileSync(path.join(root,'formula-sheet-final.html'),'utf8');
  assert.equal(await page.locator('.math-inline,.math-display').count(),(raw.match(/\$\$[\s\S]+?\$\$|\$[^$\n]+?\$/g)||[]).length);
