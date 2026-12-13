@@ -9,4 +9,6 @@
 #final-sheet>header{font-size:10px;margin-bottom:3px;padding-bottom:3px}
 #final-sheet>header span{font-size:8px}
 #final-sheet .katex{font-size:1em!important}
+#final-sheet mark{background-color:transparent;border-radius:0;padding:0 1px;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+#final-sheet .pen-word,#final-sheet .math-inline{text-indent:0}
 @media print{#final-sheet{break-after:auto;page-break-after:auto}}

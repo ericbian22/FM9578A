@@ -17,6 +17,11 @@ const {chromium}=require(path.join(os.homedir(),'.cache/codex-runtimes/codex-pri
  const raw=fs.readFileSync(path.join(root,'formula-sheet-final.html'),'utf8');
  assert.equal(await page.locator('.math-inline,.math-display').count(),(raw.match(/\$\$[\s\S]+?\$\$|\$[^$\n]+?\$/g)||[]).length);
  assert.equal(await page.locator('section[data-source]').count(),16);assert.equal(await page.locator('pre').count(),0);
+ const pen=await page.evaluate(()=>({marks:[...document.querySelectorAll('#final-sheet mark')].map(m=>m.style.backgroundImage),indents:[...document.querySelectorAll('#final-sheet p')].filter(p=>p.style.textIndent==='1.8px').length}));
+ assert.ok(pen.marks.length>20&&pen.marks.every(x=>x.startsWith('url(')),'Every highlight uses a pen stroke');
+ assert.equal(new Set(pen.marks).size,pen.marks.length,'Individual highlight strokes');assert.ok(pen.indents>0,'Occasional indents');
+ const audit=JSON.parse(fs.readFileSync(path.join(root,'downloads/final-page-audit.json'),'utf8'));
+ assert.equal(audit.sources.reduce((n,s)=>n+s.pages.length,0),202);
  console.log('PASS: single-sided layout, 16 sourced sections, every formula rendered, no clipping or code blocks.');
  }finally{await browser.close();server.close();}
 })().catch(e=>{console.error(e);process.exit(1)});

@@ -1,0 +1,1708 @@
+{
+  "scope": "202 supplied lecture pages; condensed reference, not verbatim transcription",
+  "sources": [
+    {
+      "file": "Lecture 10 FM9578A.pdf",
+      "sha256": "549c2a55815b641b856ba99e1c843fb30642e8e3faef96404a23236f2341c105",
+      "pages": [
+        {
+          "page": 1,
+          "title": "FM9578A",
+          "sheet_sections": [],
+          "treatment": "title only"
+        },
+        {
+          "page": 2,
+          "title": "Itô’s Lemma",
+          "sheet_sections": [
+            3
+          ],
+          "treatment": "formula / concept / method retained; full proof and numerical examples condensed"
+        },
+        {
+          "page": 3,
+          "title": "Why Do We Need Itô’s Lemma?",
+          "sheet_sections": [
+            3
+          ],
+          "treatment": "formula / concept / method retained; full proof and numerical examples condensed"
+        },
+        {
+          "page": 4,
+          "title": "The Underlying Itô Process",
+          "sheet_sections": [
+            3
+          ],
+          "treatment": "formula / concept / method retained; full proof and numerical examples condensed"
+        },
+        {
+          "page": 5,
+          "title": "Partial Derivatives of G(x, t)",
+          "sheet_sections": [
+            3
+          ],
+          "treatment": "formula / concept / method retained; full proof and numerical examples condensed"
+        },
+        {
+          "page": 6,
+          "title": "Why the Ordinary Chain Rule Needs a Correction",
+          "sheet_sections": [
+            3
+          ],
+          "treatment": "formula / concept / method retained; full proof and numerical examples condensed"
+        },
+        {
+          "page": 7,
+          "title": "Informal Derivation: Taylor Expansion",
+          "sheet_sections": [
+            3
+          ],
+          "treatment": "formula / concept / method retained; full proof and numerical examples condensed"
+        },
+        {
+          "page": 8,
+          "title": "The Meaning of (dz)2 = dt",
+          "sheet_sections": [
+            3
+          ],
+          "treatment": "formula / concept / method retained; full proof and numerical examples condensed"
+        },
+        {
+          "page": 9,
+          "title": "Itô’s Lemma: General Formula",
+          "sheet_sections": [
+            3
+          ],
+          "treatment": "formula / concept / method retained; full proof and numerical examples condensed"
+        },
+        {
+          "page": 10,
+          "title": "Drift and Variance of the Transformed Process",
+          "sheet_sections": [
+            3
+          ],
+          "treatment": "formula / concept / method retained; full proof and numerical examples condensed"
+        },
+        {
+          "page": 11,
+          "title": "The Role of Curvature",
+          "sheet_sections": [
+            3
+          ],
+          "treatment": "formula / concept / method retained; full proof and numerical examples condensed"
+        },
+        {
+          "page": 12,
+          "title": "Itô’s Lemma for a Stock-Price Function",
+          "sheet_sections": [
+            3
+          ],
+          "treatment": "formula / concept / method retained; full proof and numerical examples condensed"
+        },
+        {
+          "page": 13,
+          "title": "Application: The Forward Price",
+          "sheet_sections": [
+            16
+          ],
+          "treatment": "formula / concept / method retained; full proof and numerical examples condensed"
+        },
+        {
+          "page": 14,
+          "title": "Deriving the Forward-Price Process",
+          "sheet_sections": [
+            16
+          ],
+          "treatment": "formula / concept / method retained; full proof and numerical examples condensed"
+        },
+        {
+          "page": 15,
+          "title": "Forward Price: Interpretation and Pricing Measure",
+          "sheet_sections": [
+            16
+          ],
+          "treatment": "formula / concept / method retained; full proof and numerical examples condensed"
+        },
+        {
+          "page": 16,
+          "title": "(a) G(S, t) = S2, with St = zt",
+          "sheet_sections": [
+            3
+          ],
+          "treatment": "formula / concept / method retained; full proof and numerical examples condensed"
+        },
+        {
+          "page": 17,
+          "title": "(b) G(S, t) =",
+          "sheet_sections": [
+            3
+          ],
+          "treatment": "formula / concept / method retained; full proof and numerical examples condensed"
+        },
+        {
+          "page": 18,
+          "title": "(c) G(S, t) = eS2, with St = zt",
+          "sheet_sections": [
+            3
+          ],
+          "treatment": "formula / concept / method retained; full proof and numerical examples condensed"
+        },
+        {
+          "page": 19,
+          "title": "(d) G(S, t) = eσS−1",
+          "sheet_sections": [
+            3
+          ],
+          "treatment": "formula / concept / method retained; full proof and numerical examples condensed"
+        },
+        {
+          "page": 20,
+          "title": "(e) G(S, t) = eσS, with St = zt",
+          "sheet_sections": [
+            3
+          ],
+          "treatment": "formula / concept / method retained; full proof and numerical examples condensed"
+        },
+        {
+          "page": 21,
+          "title": "(f) gt =",
+          "sheet_sections": [
+            3
+          ],
+          "treatment": "formula / concept / method retained; full proof and numerical examples condensed"
+        },
+        {
+          "page": 22,
+          "title": "Geometric Brownian Motion: Question",
+          "sheet_sections": [
+            3,
+            6
+          ],
+          "treatment": "formula / concept / method retained; full proof and numerical examples condensed"
+        },
+        {
+          "page": 23,
+          "title": "(a) Deriving the Stock-Price Differential",
+          "sheet_sections": [
+            3,
+            6
+          ],
+          "treatment": "formula / concept / method retained; full proof and numerical examples condensed"
+        },
+        {
+          "page": 24,
+          "title": "(b) Expected Rate of Change",
+          "sheet_sections": [
+            3,
+            6
+          ],
+          "treatment": "formula / concept / method retained; full proof and numerical examples condensed"
+        },
+        {
+          "page": 25,
+          "title": "(c) Omitting the Variance Correction",
+          "sheet_sections": [
+            3,
+            6
+          ],
+          "treatment": "formula / concept / method retained; full proof and numerical examples condensed"
+        },
+        {
+          "page": 26,
+          "title": "(c) Expected Price Without the Correction",
+          "sheet_sections": [
+            3,
+            6
+          ],
+          "treatment": "formula / concept / method retained; full proof and numerical examples condensed"
+        },
+        {
+          "page": 27,
+          "title": "The Normal Distribution",
+          "sheet_sections": [
+            5
+          ],
+          "treatment": "formula / concept / method retained; full proof and numerical examples condensed"
+        },
+        {
+          "page": 28,
+          "title": "The Standard Normal Distribution",
+          "sheet_sections": [
+            5
+          ],
+          "treatment": "formula / concept / method retained; full proof and numerical examples condensed"
+        },
+        {
+          "page": 29,
+          "title": "The Moment Generating Function",
+          "sheet_sections": [
+            5
+          ],
+          "treatment": "formula / concept / method retained; full proof and numerical examples condensed"
+        },
+        {
+          "page": 30,
+          "title": "MGF of a Standard Normal Variable",
+          "sheet_sections": [
+            5
+          ],
+          "treatment": "formula / concept / method retained; full proof and numerical examples condensed"
+        },
+        {
+          "page": 31,
+          "title": "MGF of a General Normal Variable",
+          "sheet_sections": [
+            5
+          ],
+          "treatment": "formula / concept / method retained; full proof and numerical examples condensed"
+        },
+        {
+          "page": 32,
+          "title": "Application to a Wiener Process",
+          "sheet_sections": [
+            5
+          ],
+          "treatment": "formula / concept / method retained; full proof and numerical examples condensed"
+        },
+        {
+          "page": 33,
+          "title": "The Lognormal Distribution",
+          "sheet_sections": [
+            5
+          ],
+          "treatment": "formula / concept / method retained; full proof and numerical examples condensed"
+        },
+        {
+          "page": 34,
+          "title": "Lognormal Density and Quantiles",
+          "sheet_sections": [
+            5
+          ],
+          "treatment": "formula / concept / method retained; full proof and numerical examples condensed"
+        },
+        {
+          "page": 35,
+          "title": "Lognormal Moments from the Normal MGF",
+          "sheet_sections": [
+            5
+          ],
+          "treatment": "formula / concept / method retained; full proof and numerical examples condensed"
+        },
+        {
+          "page": 36,
+          "title": "Lognormal Mean, Median, and Mode",
+          "sheet_sections": [
+            5
+          ],
+          "treatment": "formula / concept / method retained; full proof and numerical examples condensed"
+        },
+        {
+          "page": 37,
+          "title": "Geometric Brownian Motion Is Lognormal",
+          "sheet_sections": [
+            6
+          ],
+          "treatment": "formula / concept / method retained; full proof and numerical examples condensed"
+        }
+      ]
+    },
+    {
+      "file": "Lecture 11 - 12 FM9578A.pdf",
+      "sha256": "9825b9ba6790889a940491900eee860f2bf400a36e55cda60ca5ab54410cd7e0",
+      "pages": [
+        {
+          "page": 1,
+          "title": "FM9578A",
+          "sheet_sections": [],
+          "treatment": "title only"
+        },
+        {
+          "page": 2,
+          "title": "Itô’s Lemma",
+          "sheet_sections": [
+            3
+          ],
+          "treatment": "formula / concept / method retained; full proof and numerical examples condensed"
+        },
+        {
+          "page": 3,
+          "title": "Convergence in Probability and Chebyshev’s Inequality",
+          "sheet_sections": [
+            2
+          ],
+          "treatment": "formula / concept / method retained; full proof and numerical examples condensed"
+        },
+        {
+          "page": 4,
+          "title": "Moments of the Normal Distribution",
+          "sheet_sections": [
+            2
+          ],
+          "treatment": "formula / concept / method retained; full proof and numerical examples condensed"
+        },
+        {
+          "page": 5,
+          "title": "The Underlying Itô Process",
+          "sheet_sections": [
+            3
+          ],
+          "treatment": "formula / concept / method retained; full proof and numerical examples condensed"
+        },
+        {
+          "page": 6,
+          "title": "Partial Derivatives of G(x, t)",
+          "sheet_sections": [
+            3
+          ],
+          "treatment": "formula / concept / method retained; full proof and numerical examples condensed"
+        },
+        {
+          "page": 7,
+          "title": "Why the Ordinary Chain Rule Needs a Correction",
+          "sheet_sections": [
+            3
+          ],
+          "treatment": "formula / concept / method retained; full proof and numerical examples condensed"
+        },
+        {
+          "page": 8,
+          "title": "Proof of the Ordinary Chain Rule",
+          "sheet_sections": [
+            3
+          ],
+          "treatment": "formula / concept / method retained; full proof and numerical examples condensed"
+        },
+        {
+          "page": 9,
+          "title": "Informal Derivation in Stochastic Case: Taylor Expansion",
+          "sheet_sections": [
+            3
+          ],
+          "treatment": "formula / concept / method retained; full proof and numerical examples condensed"
+        },
+        {
+          "page": 10,
+          "title": "The Meaning of (dz)2 = dt",
+          "sheet_sections": [
+            2
+          ],
+          "treatment": "formula / concept / method retained; full proof and numerical examples condensed"
+        },
+        {
+          "page": 11,
+          "title": "Proof of (dz)2 = dt",
+          "sheet_sections": [
+            2
+          ],
+          "treatment": "formula / concept / method retained; full proof and numerical examples condensed"
+        },
+        {
+          "page": 12,
+          "title": "Itô’s Lemma: General Formula",
+          "sheet_sections": [
+            3
+          ],
+          "treatment": "formula / concept / method retained; full proof and numerical examples condensed"
+        },
+        {
+          "page": 13,
+          "title": "Drift and Variance of the Transformed Process",
+          "sheet_sections": [
+            3
+          ],
+          "treatment": "formula / concept / method retained; full proof and numerical examples condensed"
+        },
+        {
+          "page": 14,
+          "title": "The Role of Curvature",
+          "sheet_sections": [
+            3
+          ],
+          "treatment": "formula / concept / method retained; full proof and numerical examples condensed"
+        },
+        {
+          "page": 15,
+          "title": "Itô’s Lemma for a Stock-Price Function",
+          "sheet_sections": [
+            3
+          ],
+          "treatment": "formula / concept / method retained; full proof and numerical examples condensed"
+        },
+        {
+          "page": 16,
+          "title": "Application: The Forward Price",
+          "sheet_sections": [
+            16
+          ],
+          "treatment": "formula / concept / method retained; full proof and numerical examples condensed"
+        },
+        {
+          "page": 17,
+          "title": "Deriving the Forward-Price Process",
+          "sheet_sections": [
+            16
+          ],
+          "treatment": "formula / concept / method retained; full proof and numerical examples condensed"
+        },
+        {
+          "page": 18,
+          "title": "Forward Price: Interpretation and Pricing Measure",
+          "sheet_sections": [
+            16
+          ],
+          "treatment": "formula / concept / method retained; full proof and numerical examples condensed"
+        },
+        {
+          "page": 19,
+          "title": "(a) G(S, t) = S2, with St = zt",
+          "sheet_sections": [
+            3
+          ],
+          "treatment": "formula / concept / method retained; full proof and numerical examples condensed"
+        },
+        {
+          "page": 20,
+          "title": "(b) G(S, t) =",
+          "sheet_sections": [
+            3
+          ],
+          "treatment": "formula / concept / method retained; full proof and numerical examples condensed"
+        },
+        {
+          "page": 21,
+          "title": "(c) G(S, t) = eS2, with St = zt",
+          "sheet_sections": [
+            3
+          ],
+          "treatment": "formula / concept / method retained; full proof and numerical examples condensed"
+        },
+        {
+          "page": 22,
+          "title": "(d) G(S, t) = eσS−1",
+          "sheet_sections": [
+            3
+          ],
+          "treatment": "formula / concept / method retained; full proof and numerical examples condensed"
+        },
+        {
+          "page": 23,
+          "title": "(e) G(S, t) = eσS, with St = zt",
+          "sheet_sections": [
+            3
+          ],
+          "treatment": "formula / concept / method retained; full proof and numerical examples condensed"
+        },
+        {
+          "page": 24,
+          "title": "(f) gt =",
+          "sheet_sections": [
+            3
+          ],
+          "treatment": "formula / concept / method retained; full proof and numerical examples condensed"
+        },
+        {
+          "page": 25,
+          "title": "Geometric Brownian Motion: Question",
+          "sheet_sections": [
+            3,
+            6
+          ],
+          "treatment": "formula / concept / method retained; full proof and numerical examples condensed"
+        },
+        {
+          "page": 26,
+          "title": "(a) Deriving the Stock-Price Differential",
+          "sheet_sections": [
+            3,
+            6
+          ],
+          "treatment": "formula / concept / method retained; full proof and numerical examples condensed"
+        },
+        {
+          "page": 27,
+          "title": "(b) Expected Rate of Change",
+          "sheet_sections": [
+            3,
+            6
+          ],
+          "treatment": "formula / concept / method retained; full proof and numerical examples condensed"
+        },
+        {
+          "page": 28,
+          "title": "(c) Omitting the Variance Correction",
+          "sheet_sections": [
+            3,
+            6
+          ],
+          "treatment": "formula / concept / method retained; full proof and numerical examples condensed"
+        },
+        {
+          "page": 29,
+          "title": "(c) Expected Price Without the Correction",
+          "sheet_sections": [
+            3,
+            6
+          ],
+          "treatment": "formula / concept / method retained; full proof and numerical examples condensed"
+        },
+        {
+          "page": 30,
+          "title": "The Lognormal Distribution",
+          "sheet_sections": [
+            5
+          ],
+          "treatment": "formula / concept / method retained; full proof and numerical examples condensed"
+        },
+        {
+          "page": 31,
+          "title": "Lognormal Density and Quantiles",
+          "sheet_sections": [
+            5
+          ],
+          "treatment": "formula / concept / method retained; full proof and numerical examples condensed"
+        },
+        {
+          "page": 32,
+          "title": "Lognormal Moments from the Normal MGF",
+          "sheet_sections": [
+            5
+          ],
+          "treatment": "formula / concept / method retained; full proof and numerical examples condensed"
+        },
+        {
+          "page": 33,
+          "title": "Lognormal Mean, Median, and Mode",
+          "sheet_sections": [
+            5
+          ],
+          "treatment": "formula / concept / method retained; full proof and numerical examples condensed"
+        },
+        {
+          "page": 34,
+          "title": "Geometric Brownian Motion Is Lognormal",
+          "sheet_sections": [
+            6
+          ],
+          "treatment": "formula / concept / method retained; full proof and numerical examples condensed"
+        },
+        {
+          "page": 35,
+          "title": "Fractional Brownian Motion: Definition",
+          "sheet_sections": [
+            4
+          ],
+          "treatment": "formula / concept / method retained; full proof and numerical examples condensed"
+        },
+        {
+          "page": 36,
+          "title": "Covariance and Correlation of fBm",
+          "sheet_sections": [
+            4
+          ],
+          "treatment": "formula / concept / method retained; full proof and numerical examples condensed"
+        },
+        {
+          "page": 37,
+          "title": "Increment Correlation and Simulation",
+          "sheet_sections": [
+            4
+          ],
+          "treatment": "formula / concept / method retained; full proof and numerical examples condensed"
+        },
+        {
+          "page": 38,
+          "title": "Simulation using Cholesky decomposition",
+          "sheet_sections": [
+            4
+          ],
+          "treatment": "formula / concept / method retained; full proof and numerical examples condensed"
+        },
+        {
+          "page": 39,
+          "title": "Cholesky Decomposition and Simulation",
+          "sheet_sections": [
+            4
+          ],
+          "treatment": "formula / concept / method retained; full proof and numerical examples condensed"
+        },
+        {
+          "page": 40,
+          "title": "Simulation of Fractional Brownian Motion",
+          "sheet_sections": [
+            4
+          ],
+          "treatment": "formula / concept / method retained; full proof and numerical examples condensed"
+        }
+      ]
+    },
+    {
+      "file": "Lectures 13-14 FM9578A.pdf",
+      "sha256": "fe6dad2626b1f04b45964770936093e7887e682a9327ca6c3b0a254ae0d9d18a",
+      "pages": [
+        {
+          "page": 1,
+          "title": "FM9578A",
+          "sheet_sections": [],
+          "treatment": "title only"
+        },
+        {
+          "page": 2,
+          "title": "Geometric Brownian motion",
+          "sheet_sections": [
+            5,
+            6
+          ],
+          "treatment": "formula / concept / method retained; full proof and numerical examples condensed"
+        },
+        {
+          "page": 3,
+          "title": "Apply Itô’s lemma to ln St",
+          "sheet_sections": [
+            5,
+            6
+          ],
+          "treatment": "formula / concept / method retained; full proof and numerical examples condensed"
+        },
+        {
+          "page": 4,
+          "title": "Integrate the stochastic differential equation",
+          "sheet_sections": [
+            5,
+            6
+          ],
+          "treatment": "formula / concept / method retained; full proof and numerical examples condensed"
+        },
+        {
+          "page": 5,
+          "title": "The lognormal property of stock prices",
+          "sheet_sections": [
+            5,
+            6
+          ],
+          "treatment": "formula / concept / method retained; full proof and numerical examples condensed"
+        },
+        {
+          "page": 6,
+          "title": "Mean and variance of the future stock price",
+          "sheet_sections": [
+            5,
+            6
+          ],
+          "treatment": "formula / concept / method retained; full proof and numerical examples condensed"
+        },
+        {
+          "page": 7,
+          "title": "Example 1: A probability interval for ST",
+          "sheet_sections": [
+            5,
+            6
+          ],
+          "treatment": "formula / concept / method retained; full proof and numerical examples condensed"
+        },
+        {
+          "page": 8,
+          "title": "Example 2: Expected value and standard deviation",
+          "sheet_sections": [
+            5,
+            6
+          ],
+          "treatment": "formula / concept / method retained; full proof and numerical examples condensed"
+        },
+        {
+          "page": 9,
+          "title": "Mean, median, and mode of ST",
+          "sheet_sections": [
+            5,
+            6
+          ],
+          "treatment": "formula / concept / method retained; full proof and numerical examples condensed"
+        },
+        {
+          "page": 10,
+          "title": "Continuously compounded rate of return",
+          "sheet_sections": [
+            5,
+            6
+          ],
+          "treatment": "formula / concept / method retained; full proof and numerical examples condensed"
+        },
+        {
+          "page": 11,
+          "title": "Distribution of the continuously compounded return",
+          "sheet_sections": [
+            5,
+            6
+          ],
+          "treatment": "formula / concept / method retained; full proof and numerical examples condensed"
+        },
+        {
+          "page": 12,
+          "title": "Total log return versus annualized log return",
+          "sheet_sections": [
+            5,
+            6
+          ],
+          "treatment": "formula / concept / method retained; full proof and numerical examples condensed"
+        },
+        {
+          "page": 13,
+          "title": "Example 3: Distribution of annualized log return",
+          "sheet_sections": [
+            5,
+            6
+          ],
+          "treatment": "formula / concept / method retained; full proof and numerical examples condensed"
+        },
+        {
+          "page": 14,
+          "title": "The central no-arbitrage idea",
+          "sheet_sections": [
+            7,
+            14
+          ],
+          "treatment": "formula / concept / method retained; full proof and numerical examples condensed"
+        },
+        {
+          "page": 15,
+          "title": "Illustration: a hedge ratio of 0.4",
+          "sheet_sections": [
+            7,
+            14
+          ],
+          "treatment": "formula / concept / method retained; full proof and numerical examples condensed"
+        },
+        {
+          "page": 16,
+          "title": "Why the hedge needs rebalancing",
+          "sheet_sections": [
+            7,
+            14
+          ],
+          "treatment": "formula / concept / method retained; full proof and numerical examples condensed"
+        },
+        {
+          "page": 17,
+          "title": "Assumptions of the Black Scholes Merton BSM model",
+          "sheet_sections": [
+            7,
+            14
+          ],
+          "treatment": "formula / concept / method retained; full proof and numerical examples condensed"
+        },
+        {
+          "page": 18,
+          "title": "The stock and derivative processes",
+          "sheet_sections": [
+            7,
+            14
+          ],
+          "treatment": "formula / concept / method retained; full proof and numerical examples condensed"
+        },
+        {
+          "page": 19,
+          "title": "A locally riskless portfolio",
+          "sheet_sections": [
+            7,
+            14
+          ],
+          "treatment": "formula / concept / method retained; full proof and numerical examples condensed"
+        },
+        {
+          "page": 20,
+          "title": "Cancellation of the random terms",
+          "sheet_sections": [
+            7,
+            14
+          ],
+          "treatment": "formula / concept / method retained; full proof and numerical examples condensed"
+        },
+        {
+          "page": 21,
+          "title": "Derivation of the BSM differential equation",
+          "sheet_sections": [
+            7,
+            14
+          ],
+          "treatment": "formula / concept / method retained; full proof and numerical examples condensed"
+        },
+        {
+          "page": 22,
+          "title": "Interpreting the BSM PDE",
+          "sheet_sections": [
+            7,
+            14
+          ],
+          "treatment": "formula / concept / method retained; full proof and numerical examples condensed"
+        },
+        {
+          "page": 23,
+          "title": "Terminal conditions: European options",
+          "sheet_sections": [
+            7,
+            14
+          ],
+          "treatment": "formula / concept / method retained; full proof and numerical examples condensed"
+        },
+        {
+          "page": 24,
+          "title": "Example 4: a forward contract",
+          "sheet_sections": [
+            7,
+            14
+          ],
+          "treatment": "formula / concept / method retained; full proof and numerical examples condensed"
+        },
+        {
+          "page": 25,
+          "title": "A perpetual derivative",
+          "sheet_sections": [
+            16
+          ],
+          "treatment": "formula / concept / method retained; full proof and numerical examples condensed"
+        },
+        {
+          "page": 26,
+          "title": "Case 1: The stock price is below H",
+          "sheet_sections": [
+            16
+          ],
+          "treatment": "formula / concept / method retained; full proof and numerical examples condensed"
+        },
+        {
+          "page": 27,
+          "title": "Case 2: The stock price is above H",
+          "sheet_sections": [
+            16
+          ],
+          "treatment": "formula / concept / method retained; full proof and numerical examples condensed"
+        },
+        {
+          "page": 28,
+          "title": "Calculating α: derivatives",
+          "sheet_sections": [
+            16
+          ],
+          "treatment": "formula / concept / method retained; full proof and numerical examples condensed"
+        },
+        {
+          "page": 29,
+          "title": "Calculating α",
+          "sheet_sections": [
+            16
+          ],
+          "treatment": "formula / concept / method retained; full proof and numerical examples condensed"
+        },
+        {
+          "page": 30,
+          "title": "Perpetual derivative: value as a function of S",
+          "sheet_sections": [
+            16
+          ],
+          "treatment": "formula / concept / method retained; full proof and numerical examples condensed"
+        },
+        {
+          "page": 31,
+          "title": "Risk-neutral valuation: the central idea",
+          "sheet_sections": [
+            8
+          ],
+          "treatment": "formula / concept / method retained; full proof and numerical examples condensed"
+        },
+        {
+          "page": 32,
+          "title": "The risk-neutral valuation procedure",
+          "sheet_sections": [
+            8
+          ],
+          "treatment": "formula / concept / method retained; full proof and numerical examples condensed"
+        },
+        {
+          "page": 33,
+          "title": "Application: value of a long forward contract",
+          "sheet_sections": [
+            8
+          ],
+          "treatment": "formula / concept / method retained; full proof and numerical examples condensed"
+        },
+        {
+          "page": 34,
+          "title": "Example 5 Forward contract",
+          "sheet_sections": [
+            8
+          ],
+          "treatment": "formula / concept / method retained; full proof and numerical examples condensed"
+        },
+        {
+          "page": 35,
+          "title": "European option pricing formulas",
+          "sheet_sections": [
+            8
+          ],
+          "treatment": "formula / concept / method retained; full proof and numerical examples condensed"
+        },
+        {
+          "page": 36,
+          "title": "Risk-neutral distribution of the stock price",
+          "sheet_sections": [
+            8
+          ],
+          "treatment": "formula / concept / method retained; full proof and numerical examples condensed"
+        },
+        {
+          "page": 37,
+          "title": "Why N(d2) is the exercise probability",
+          "sheet_sections": [
+            8
+          ],
+          "treatment": "formula / concept / method retained; full proof and numerical examples condensed"
+        },
+        {
+          "page": 38,
+          "title": "Deriving the call formula from its payoff",
+          "sheet_sections": [
+            8
+          ],
+          "treatment": "formula / concept / method retained; full proof and numerical examples condensed"
+        },
+        {
+          "page": 39,
+          "title": "Interpreting the two call-price terms",
+          "sheet_sections": [
+            8
+          ],
+          "treatment": "formula / concept / method retained; full proof and numerical examples condensed"
+        },
+        {
+          "page": 40,
+          "title": "European puts and put–call parity",
+          "sheet_sections": [
+            8
+          ],
+          "treatment": "formula / concept / method retained; full proof and numerical examples condensed"
+        },
+        {
+          "page": 41,
+          "title": "European and American exercise",
+          "sheet_sections": [
+            12
+          ],
+          "treatment": "formula / concept / method retained; full proof and numerical examples condensed"
+        },
+        {
+          "page": 42,
+          "title": "Limiting behavior: very high stock prices",
+          "sheet_sections": [
+            12
+          ],
+          "treatment": "formula / concept / method retained; full proof and numerical examples condensed"
+        },
+        {
+          "page": 43,
+          "title": "Limiting behavior: volatility approaches zero",
+          "sheet_sections": [
+            12
+          ],
+          "treatment": "formula / concept / method retained; full proof and numerical examples condensed"
+        },
+        {
+          "page": 44,
+          "title": "The cumulative standard normal distribution",
+          "sheet_sections": [
+            8
+          ],
+          "treatment": "formula / concept / method retained; full proof and numerical examples condensed"
+        },
+        {
+          "page": 45,
+          "title": "Example 6: calculating d1 and d2",
+          "sheet_sections": [
+            8
+          ],
+          "treatment": "formula / concept / method retained; full proof and numerical examples condensed"
+        }
+      ]
+    },
+    {
+      "file": "Lecture 15 FM9578A.pdf",
+      "sha256": "49af285d93a76b86e51991051d7175fbd83d70351fad6a29847a2c39c7036b5f",
+      "pages": [
+        {
+          "page": 1,
+          "title": "Lecture 15: FM9578A",
+          "sheet_sections": [],
+          "treatment": "title only"
+        },
+        {
+          "page": 2,
+          "title": "Learning objectives",
+          "sheet_sections": [
+            9,
+            13
+          ],
+          "treatment": "formula / concept / method retained; full proof and numerical examples condensed"
+        },
+        {
+          "page": 3,
+          "title": "Learning objectives",
+          "sheet_sections": [
+            9,
+            13
+          ],
+          "treatment": "formula / concept / method retained; full proof and numerical examples condensed"
+        },
+        {
+          "page": 4,
+          "title": "Learning objectives",
+          "sheet_sections": [
+            9,
+            13
+          ],
+          "treatment": "formula / concept / method retained; full proof and numerical examples condensed"
+        },
+        {
+          "page": 5,
+          "title": "Why do we hedge options?",
+          "sheet_sections": [
+            14
+          ],
+          "treatment": "formula / concept / method retained; full proof and numerical examples condensed"
+        },
+        {
+          "page": 6,
+          "title": "Why do we hedge options?",
+          "sheet_sections": [
+            14
+          ],
+          "treatment": "formula / concept / method retained; full proof and numerical examples condensed"
+        },
+        {
+          "page": 7,
+          "title": "Why do we hedge options?",
+          "sheet_sections": [
+            14
+          ],
+          "treatment": "formula / concept / method retained; full proof and numerical examples condensed"
+        },
+        {
+          "page": 8,
+          "title": "Naked versus covered call",
+          "sheet_sections": [
+            14
+          ],
+          "treatment": "formula / concept / method retained; full proof and numerical examples condensed"
+        },
+        {
+          "page": 9,
+          "title": "Naked versus covered call",
+          "sheet_sections": [
+            14
+          ],
+          "treatment": "formula / concept / method retained; full proof and numerical examples condensed"
+        },
+        {
+          "page": 10,
+          "title": "Naked versus covered call",
+          "sheet_sections": [
+            14
+          ],
+          "treatment": "formula / concept / method retained; full proof and numerical examples condensed"
+        },
+        {
+          "page": 11,
+          "title": "The Greek-letter toolkit",
+          "sheet_sections": [
+            8,
+            9
+          ],
+          "treatment": "formula / concept / method retained; full proof and numerical examples condensed"
+        },
+        {
+          "page": 12,
+          "title": "The Greek-letter toolkit",
+          "sheet_sections": [
+            8,
+            9
+          ],
+          "treatment": "formula / concept / method retained; full proof and numerical examples condensed"
+        },
+        {
+          "page": 13,
+          "title": "The Greek-letter toolkit",
+          "sheet_sections": [
+            8,
+            9
+          ],
+          "treatment": "formula / concept / method retained; full proof and numerical examples condensed"
+        },
+        {
+          "page": 14,
+          "title": "The Greek-letter toolkit",
+          "sheet_sections": [
+            8,
+            9
+          ],
+          "treatment": "formula / concept / method retained; full proof and numerical examples condensed"
+        },
+        {
+          "page": 15,
+          "title": "BSM notation and assumptions",
+          "sheet_sections": [
+            8,
+            9
+          ],
+          "treatment": "formula / concept / method retained; full proof and numerical examples condensed"
+        },
+        {
+          "page": 16,
+          "title": "BSM notation and assumptions",
+          "sheet_sections": [
+            8,
+            9
+          ],
+          "treatment": "formula / concept / method retained; full proof and numerical examples condensed"
+        },
+        {
+          "page": 17,
+          "title": "BSM notation and assumptions",
+          "sheet_sections": [
+            8,
+            9
+          ],
+          "treatment": "formula / concept / method retained; full proof and numerical examples condensed"
+        },
+        {
+          "page": 18,
+          "title": "Delta and its interpretation",
+          "sheet_sections": [
+            8,
+            9
+          ],
+          "treatment": "formula / concept / method retained; full proof and numerical examples condensed"
+        },
+        {
+          "page": 19,
+          "title": "Delta and its interpretation",
+          "sheet_sections": [
+            8,
+            9
+          ],
+          "treatment": "formula / concept / method retained; full proof and numerical examples condensed"
+        },
+        {
+          "page": 20,
+          "title": "Delta and its interpretation",
+          "sheet_sections": [
+            8,
+            9
+          ],
+          "treatment": "formula / concept / method retained; full proof and numerical examples condensed"
+        },
+        {
+          "page": 21,
+          "title": "Delta and its interpretation",
+          "sheet_sections": [
+            8,
+            9
+          ],
+          "treatment": "formula / concept / method retained; full proof and numerical examples condensed"
+        },
+        {
+          "page": 22,
+          "title": "Derivation: call delta",
+          "sheet_sections": [
+            8,
+            9
+          ],
+          "treatment": "formula / concept / method retained; full proof and numerical examples condensed"
+        },
+        {
+          "page": 23,
+          "title": "Delta hedge: numerical illustration",
+          "sheet_sections": [
+            13,
+            14
+          ],
+          "treatment": "formula / concept / method retained; full proof and numerical examples condensed"
+        },
+        {
+          "page": 24,
+          "title": "Delta hedging is dynamic",
+          "sheet_sections": [
+            13,
+            14
+          ],
+          "treatment": "formula / concept / method retained; full proof and numerical examples condensed"
+        },
+        {
+          "page": 25,
+          "title": "Delta hedging is dynamic",
+          "sheet_sections": [
+            13,
+            14
+          ],
+          "treatment": "formula / concept / method retained; full proof and numerical examples condensed"
+        },
+        {
+          "page": 26,
+          "title": "Delta hedging is dynamic",
+          "sheet_sections": [
+            13,
+            14
+          ],
+          "treatment": "formula / concept / method retained; full proof and numerical examples condensed"
+        },
+        {
+          "page": 27,
+          "title": "Delta hedging is dynamic",
+          "sheet_sections": [
+            13,
+            14
+          ],
+          "treatment": "formula / concept / method retained; full proof and numerical examples condensed"
+        },
+        {
+          "page": 28,
+          "title": "Delta as a function of stock price",
+          "sheet_sections": [
+            9
+          ],
+          "treatment": "formula / concept / method retained; full proof and numerical examples condensed"
+        },
+        {
+          "page": 29,
+          "title": "Theta: time decay",
+          "sheet_sections": [
+            9
+          ],
+          "treatment": "formula / concept / method retained; full proof and numerical examples condensed"
+        },
+        {
+          "page": 30,
+          "title": "Theta: numerical interpretation",
+          "sheet_sections": [
+            9
+          ],
+          "treatment": "formula / concept / method retained; full proof and numerical examples condensed"
+        },
+        {
+          "page": 31,
+          "title": "Theta: numerical interpretation",
+          "sheet_sections": [
+            9
+          ],
+          "treatment": "formula / concept / method retained; full proof and numerical examples condensed"
+        },
+        {
+          "page": 32,
+          "title": "Theta: numerical interpretation",
+          "sheet_sections": [
+            9
+          ],
+          "treatment": "formula / concept / method retained; full proof and numerical examples condensed"
+        },
+        {
+          "page": 33,
+          "title": "Gamma: curvature risk",
+          "sheet_sections": [
+            9
+          ],
+          "treatment": "formula / concept / method retained; full proof and numerical examples condensed"
+        },
+        {
+          "page": 34,
+          "title": "Derivation: BSM gamma",
+          "sheet_sections": [
+            9
+          ],
+          "treatment": "formula / concept / method retained; full proof and numerical examples condensed"
+        },
+        {
+          "page": 35,
+          "title": "Second-order approximation: delta–gamma",
+          "sheet_sections": [
+            11
+          ],
+          "treatment": "formula / concept / method retained; full proof and numerical examples condensed"
+        },
+        {
+          "page": 36,
+          "title": "Gamma and Hedging Error",
+          "sheet_sections": [
+            11
+          ],
+          "treatment": "formula / concept / method retained; full proof and numerical examples condensed"
+        },
+        {
+          "page": 37,
+          "title": "Gamma Hedging Error: Numerical Example",
+          "sheet_sections": [
+            11
+          ],
+          "treatment": "formula / concept / method retained; full proof and numerical examples condensed"
+        },
+        {
+          "page": 38,
+          "title": "Gamma and hedging error",
+          "sheet_sections": [
+            11
+          ],
+          "treatment": "formula / concept / method retained; full proof and numerical examples condensed"
+        },
+        {
+          "page": 39,
+          "title": "Constructing Delta–Gamma Neutrality",
+          "sheet_sections": [
+            13
+          ],
+          "treatment": "formula / concept / method retained; full proof and numerical examples condensed"
+        },
+        {
+          "page": 40,
+          "title": "Stock-Driven P&L Before and After Hedging",
+          "sheet_sections": [
+            11
+          ],
+          "treatment": "formula / concept / method retained; full proof and numerical examples condensed"
+        }
+      ]
+    },
+    {
+      "file": "Lecture 16 FM9578A.pdf",
+      "sha256": "a46a6fb4fed79d0663e9f5adde5434cba90a68d9d56081e48c7841820347b4c9",
+      "pages": [
+        {
+          "page": 1,
+          "title": "Lecture 16: FM9578A",
+          "sheet_sections": [],
+          "treatment": "title only"
+        },
+        {
+          "page": 2,
+          "title": "Learning objectives",
+          "sheet_sections": [
+            11,
+            15
+          ],
+          "treatment": "formula / concept / method retained; full proof and numerical examples condensed"
+        },
+        {
+          "page": 3,
+          "title": "Learning objectives",
+          "sheet_sections": [
+            11,
+            15
+          ],
+          "treatment": "formula / concept / method retained; full proof and numerical examples condensed"
+        },
+        {
+          "page": 4,
+          "title": "BSM PDE connects the Greeks",
+          "sheet_sections": [
+            9
+          ],
+          "treatment": "formula / concept / method retained; full proof and numerical examples condensed"
+        },
+        {
+          "page": 5,
+          "title": "Vega: sensitivity to volatility",
+          "sheet_sections": [
+            9
+          ],
+          "treatment": "formula / concept / method retained; full proof and numerical examples condensed"
+        },
+        {
+          "page": 6,
+          "title": "Vega: Effect of time to maturity",
+          "sheet_sections": [
+            10
+          ],
+          "treatment": "formula / concept / method retained; full proof and numerical examples condensed"
+        },
+        {
+          "page": 7,
+          "title": "Vega: Maximization with respect to stock price",
+          "sheet_sections": [
+            10
+          ],
+          "treatment": "formula / concept / method retained; full proof and numerical examples condensed"
+        },
+        {
+          "page": 8,
+          "title": "Solution: Maximizing vega",
+          "sheet_sections": [
+            10
+          ],
+          "treatment": "formula / concept / method retained; full proof and numerical examples condensed"
+        },
+        {
+          "page": 9,
+          "title": "Solution: Verification and numerical example",
+          "sheet_sections": [
+            10
+          ],
+          "treatment": "formula / concept / method retained; full proof and numerical examples condensed"
+        },
+        {
+          "page": 10,
+          "title": "Maximum vega: Interpretation",
+          "sheet_sections": [
+            10
+          ],
+          "treatment": "formula / concept / method retained; full proof and numerical examples condensed"
+        },
+        {
+          "page": 11,
+          "title": "Vega-neutral hedge: example",
+          "sheet_sections": [
+            13
+          ],
+          "treatment": "formula / concept / method retained; full proof and numerical examples condensed"
+        },
+        {
+          "page": 12,
+          "title": "Rho: interest-rate sensitivity",
+          "sheet_sections": [
+            9
+          ],
+          "treatment": "formula / concept / method retained; full proof and numerical examples condensed"
+        },
+        {
+          "page": 13,
+          "title": "Taylor expansion: a multi-risk P&L",
+          "sheet_sections": [
+            11
+          ],
+          "treatment": "formula / concept / method retained; full proof and numerical examples condensed"
+        },
+        {
+          "page": 14,
+          "title": "Realities of hedging",
+          "sheet_sections": [
+            11
+          ],
+          "treatment": "formula / concept / method retained; full proof and numerical examples condensed"
+        },
+        {
+          "page": 15,
+          "title": "Scenario analysis",
+          "sheet_sections": [
+            11
+          ],
+          "treatment": "formula / concept / method retained; full proof and numerical examples condensed"
+        },
+        {
+          "page": 16,
+          "title": "Extensions to dividend-paying stocks",
+          "sheet_sections": [
+            12
+          ],
+          "treatment": "formula / concept / method retained; full proof and numerical examples condensed"
+        },
+        {
+          "page": 17,
+          "title": "Portfolio insurance",
+          "sheet_sections": [
+            15
+          ],
+          "treatment": "formula / concept / method retained; full proof and numerical examples condensed"
+        },
+        {
+          "page": 18,
+          "title": "Example: delta–gamma–theta P&L",
+          "sheet_sections": [
+            11
+          ],
+          "treatment": "formula / concept / method retained; full proof and numerical examples condensed"
+        },
+        {
+          "page": 19,
+          "title": "Example: hedge design",
+          "sheet_sections": [
+            13
+          ],
+          "treatment": "formula / concept / method retained; full proof and numerical examples condensed"
+        },
+        {
+          "page": 20,
+          "title": "Example: hedge design",
+          "sheet_sections": [
+            13
+          ],
+          "treatment": "formula / concept / method retained; full proof and numerical examples condensed"
+        },
+        {
+          "page": 21,
+          "title": "Exercise 19.12: Portfolio insurance",
+          "sheet_sections": [
+            12,
+            15
+          ],
+          "treatment": "formula / concept / method retained; full proof and numerical examples condensed"
+        },
+        {
+          "page": 22,
+          "title": "Solution: Portfolio insurance parameters",
+          "sheet_sections": [
+            12,
+            15
+          ],
+          "treatment": "formula / concept / method retained; full proof and numerical examples condensed"
+        },
+        {
+          "page": 23,
+          "title": "Solution (a): Buying European put options",
+          "sheet_sections": [
+            12,
+            15
+          ],
+          "treatment": "formula / concept / method retained; full proof and numerical examples condensed"
+        },
+        {
+          "page": 24,
+          "title": "Solution (a): Cost of portfolio insurance",
+          "sheet_sections": [
+            12,
+            15
+          ],
+          "treatment": "formula / concept / method retained; full proof and numerical examples condensed"
+        },
+        {
+          "page": 25,
+          "title": "Solution (b): Put–call parity",
+          "sheet_sections": [
+            12,
+            15
+          ],
+          "treatment": "formula / concept / method retained; full proof and numerical examples condensed"
+        },
+        {
+          "page": 26,
+          "title": "Solution (b): Pricing the European call",
+          "sheet_sections": [
+            12,
+            15
+          ],
+          "treatment": "formula / concept / method retained; full proof and numerical examples condensed"
+        },
+        {
+          "page": 27,
+          "title": "Solution (b): Alternative insurance strategy",
+          "sheet_sections": [
+            12,
+            15
+          ],
+          "treatment": "formula / concept / method retained; full proof and numerical examples condensed"
+        },
+        {
+          "page": 28,
+          "title": "Solution (c): Dynamic portfolio insurance",
+          "sheet_sections": [
+            12,
+            15
+          ],
+          "treatment": "formula / concept / method retained; full proof and numerical examples condensed"
+        },
+        {
+          "page": 29,
+          "title": "Solution (c): Initial asset allocation",
+          "sheet_sections": [
+            12,
+            15
+          ],
+          "treatment": "formula / concept / method retained; full proof and numerical examples condensed"
+        },
+        {
+          "page": 30,
+          "title": "Solution (d): Portfolio insurance using futures",
+          "sheet_sections": [
+            12,
+            15
+          ],
+          "treatment": "formula / concept / method retained; full proof and numerical examples condensed"
+        },
+        {
+          "page": 31,
+          "title": "Solution (d): Initial futures position",
+          "sheet_sections": [
+            12,
+            15
+          ],
+          "treatment": "formula / concept / method retained; full proof and numerical examples condensed"
+        },
+        {
+          "page": 32,
+          "title": "Solution (d): Number of futures contracts",
+          "sheet_sections": [
+            12,
+            15
+          ],
+          "treatment": "formula / concept / method retained; full proof and numerical examples condensed"
+        },
+        {
+          "page": 33,
+          "title": "Exercise 19.20: Hedging a portfolio of options",
+          "sheet_sections": [
+            13
+          ],
+          "treatment": "formula / concept / method retained; full proof and numerical examples condensed"
+        },
+        {
+          "page": 34,
+          "title": "Solution: Calculating the portfolio Greeks",
+          "sheet_sections": [
+            13
+          ],
+          "treatment": "formula / concept / method retained; full proof and numerical examples condensed"
+        },
+        {
+          "page": 35,
+          "title": "Solution (a): Constructing a delta–gamma hedge",
+          "sheet_sections": [
+            13
+          ],
+          "treatment": "formula / concept / method retained; full proof and numerical examples condensed"
+        },
+        {
+          "page": 36,
+          "title": "Solution (a): Achieving delta neutrality",
+          "sheet_sections": [
+            13
+          ],
+          "treatment": "formula / concept / method retained; full proof and numerical examples condensed"
+        },
+        {
+          "page": 37,
+          "title": "Solution (b): Constructing a delta–vega hedge",
+          "sheet_sections": [
+            13
+          ],
+          "treatment": "formula / concept / method retained; full proof and numerical examples condensed"
+        },
+        {
+          "page": 38,
+          "title": "Solution (b): Achieving delta neutrality",
+          "sheet_sections": [
+            13
+          ],
+          "treatment": "formula / concept / method retained; full proof and numerical examples condensed"
+        },
+        {
+          "page": 39,
+          "title": "Solution (b): Verification of the hedge",
+          "sheet_sections": [
+            13
+          ],
+          "treatment": "formula / concept / method retained; full proof and numerical examples condensed"
+        },
+        {
+          "page": 40,
+          "title": "Comparison: Delta–gamma vs. delta–vega hedging",
+          "sheet_sections": [
+            13
+          ],
+          "treatment": "formula / concept / method retained; full proof and numerical examples condensed"
+        }
+      ]
+    }
+  ]
+}

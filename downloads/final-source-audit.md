@@ -62,7 +62,7 @@ Page numbers are physical PDF pages, starting at 1.
 | Q6 Greeks / maximum / P&L | a,b,c | §9: delta, gamma, vega; §10: derivative, stationary stock level and maximum proof; §11: signed multi-risk Taylor approximation with §9 units. |
 | Q7 multi-instrument hedge | a,b,c,d | §13: signed aggregation, gamma hedge then stock and residual vega; two option equations then stock; §11: original line-plus-parabola, delta-only parabola and second-order flat hedge, with local-risk caveat. |
 | Q8 portfolio insurance | a,b,c,d | §15: units, strike, premium using §8; parity call/bond; premium-inclusive wealth less delta stock holding; jump/liquidity explanation. |
-| Q9 homogeneity | a,b,c | §8: calculate first call, scale S and K together; §9: unchanged delta and inversely scaled gamma, scaled dollar exposure. |
+| Q9 homogeneity | a,b,c | §8: calculate first call; §9: scale S and K together, unchanged delta and inversely scaled gamma, scaled dollar exposure. |
 | Q10 financed rebalancing | a,b,c,d | §14: shares and initial cash; accrue cash and mark total position; trade change in shares, update cash and verify unchanged value; explain gamma/time/financing effects. |
 
 ## Two source issues handled explicitly
@@ -73,3 +73,14 @@ Page numbers are physical PDF pages, starting at 1.
 ## Compression choices
 
 The sheet retains the formulas, conditions, variable meanings and decision steps. Numerical slide examples, repeated learning-objective builds, full mock numerical answers, extended prose proofs and decorative figures are not copied. P&L sketch instructions remain. There is no programming pseudocode. The final sheet uses the full single side rather than the old edition's two sides and blank half-page.
+
+
+## Second audit and print proof
+
+Rechecked all 202 lecture pages and all 34 mock subparts. [The page-by-page map](final-page-audit.json) records each slide title, source-file hash and destination section, including title-only and condensed example/proof pages. No external mathematical sources were used.
+
+Added or made explicit: normal standardization; MGF derivatives; the substituted Chebyshev bound; normal, OU, matrix and hedge-symbol meanings; the truncated stock expectation behind the BSM call derivation; the naked/covered call payoff; the high-stock-price limit; and the maturity/volatility caveat for vega. The Q9 scaling cue is now next to the Greek formulas in section 9. These changes retain the earlier core formulas; repeated wording was tightened, and body size remains 9.1 CSS px (about 6.8 pt).
+
+The PDF is checked as one 612 × 792 point Letter page, with no horizontal formula overflow, missing math renderings or clipped column ends. A rendered print proof is inspected at full-page and enlarged scales. This is a dense, small-print sheet: digital proofing cannot guarantee the output of a particular printer or individual visual comfort. Print at actual size / 100%; avoid shrink-to-fit.
+
+Final-only handwriting changes: slightly stronger letter slants and prose-word baseline variation; steady digits, subscripts and fraction bars; occasional small first-line indents and paragraph offsets; translucent marker strokes with uneven ends, height and overlaps. These are deterministic so the website and PDF match. They do not alter notation or mathematical layout.
