@@ -31,9 +31,10 @@ document.addEventListener('DOMContentLoaded',()=>{
  // Occasional small indents and spacing differences, within the column gutters.
  sheet.querySelectorAll('.column p').forEach((p,index)=>{
   p.style.position='relative';p.style.left=`${(-rand()*.35).toFixed(2)}px`;
-  p.style.marginTop=`${(1.6+rand()*.4).toFixed(2)}px`;
-  p.style.marginBottom=`${(1.6+rand()*.4).toFixed(2)}px`;
-  if(index%6===2&&!p.firstElementChild?.classList.contains('math-inline'))p.style.textIndent='1.8px';
+  const grouped=sheet.classList.contains('personal-content');
+  p.style.marginTop=`${((grouped?.1:1.6)+rand()*(grouped?.2:.4)).toFixed(2)}px`;
+  p.style.marginBottom=`${((grouped?.1:1.6)+rand()*(grouped?.2:.4)).toFixed(2)}px`;
+  if(index%6===2&&!p.firstElementChild?.classList.contains('math-inline'))p.style.textIndent=grouped?'0.6px':'1.8px';
  });
  if(sheet.textContent!==textBefore)throw new Error('Pen styling changed content');
 });

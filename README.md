@@ -48,6 +48,6 @@ KaTeX is bundled locally; its license is in assets/katex/LICENSE. No remote font
 
 ## Final exam: one-sided edition
 
-The separate [final sheet](formula-sheet-final.html) covers the supplied Lectures 10–16 and gives method references for all 10 mock questions (34 subparts). It uses the personal handwriting font in graphite gray, with labeled formulas and no programming pseudocode. [Download the single-sided Letter PDF](downloads/FM9578A-final-one-side.pdf) and [check formula provenance and coverage](downloads/final-source-audit.md). Existing course sheets remain unchanged.
+The separate [final sheet](formula-sheet-final.html) reproduces the supplied personal mock-final PDF: 10 questions, 34 subparts, 169 numbered steps, trap notes and the P&L sketch. It retains the personal handwriting in graphite gray on one Letter side. [Download the PDF](downloads/FM9578A-final-one-side.pdf) and [check the replacement audit](downloads/personal-final-source-audit.md). Edit `content/final-personal.txt`, run `python scripts/build-personal-final.py`, then `node scripts/check-final-sheet.cjs`. Existing course sheets remain unchanged.
 
 Verify and regenerate locally with `node scripts/check-final-sheet.cjs`; this checks rendered math and column bounds and exports the PDF.

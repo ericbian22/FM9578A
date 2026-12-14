@@ -15,3 +15,16 @@
 #final-sheet mark{background-color:transparent;border-radius:0;padding:0 1px;box-decoration-break:clone;-webkit-box-decoration-break:clone}
 #final-sheet .pen-word,#final-sheet .math-inline{text-indent:0}
 @media print{#final-sheet{break-after:auto;page-break-after:auto}}
+/* The supplied replacement uses tightly grouped, numbered solution lines. */
+#final-sheet.personal-content .column h2{margin:3px 0 2px;font-size:10px}
+#final-sheet.personal-content h3{font-size:9.1px;line-height:1.14;font-weight:400;margin:3px 0 1px}
+#final-sheet.personal-content .column p{margin:0;line-height:1.12}
+#final-sheet.personal-content .column section{margin-bottom:2px}
+#final-sheet.personal-content .notation-strip{font-size:8px;line-height:1.12;margin:2px 0 3px}
+#final-sheet.personal-content>header span{font-size:7.4px}
+#final-sheet .step-label{white-space:nowrap}
+#final-sheet .step-number{display:inline-flex;align-items:center;justify-content:center;width:.95em;height:.95em;border:.45px solid currentColor;border-radius:48% 52% 49% 46%;font-size:.82em;vertical-align:baseline;margin-left:1px}
+#final-sheet .trap-label{font-weight:400}
+#final-sheet .hedge-sketch{display:block;width:100%;height:74px;object-fit:contain;margin:2px 0}
+
+#final-sheet.personal-content .katex{line-height:1.16}
