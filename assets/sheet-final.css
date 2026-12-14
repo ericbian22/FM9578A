@@ -2,7 +2,7 @@
 @font-face{font-family:PersonalFinalPen;src:url('fonts/PersonalFinalPen.ttf?v=final4') format('truetype');font-weight:400;font-display:block}
 @font-face{font-family:PersonalFinalAlternate;src:url('fonts/PersonalFinalAlternate.ttf?v=final4') format('truetype');font-weight:400;font-display:block}
 #final-sheet .pen-letter,#final-sheet .katex .pen-letter{font-family:var(--final-pen,PersonalFinalPen),PersonalStudyPen,KaTeX_Main,serif!important}
-#final-sheet{padding:.17in .18in;font-family:PersonalStudyPen,Mynerve,cursive;color:#505050}
+#final-sheet{padding:.17in .18in;font-family:PersonalStudyPen,Mynerve,cursive;color:#282828}
 #final-sheet .column{font-size:9.1px;line-height:1.16;padding-right:0}
 #final-sheet .columns{gap:9px}
 #final-sheet .column h2{font-size:9.6px;line-height:1.12;margin:4px 0 2px;padding:0 0 2px}
@@ -23,7 +23,7 @@
 #final-sheet.personal-content .notation-strip{font-size:8px;line-height:1.12;margin:2px 0 3px}
 #final-sheet.personal-content>header span{font-size:7.4px}
 #final-sheet .step-label{white-space:nowrap}
-#final-sheet .step-number{display:inline-flex;align-items:center;justify-content:center;width:.95em;height:.95em;border:.45px solid currentColor;border-radius:48% 52% 49% 46%;font-size:.82em;vertical-align:baseline;margin-left:1px}
+#final-sheet .step-number{display:inline-flex;align-items:center;justify-content:center;width:.95em;height:.95em;border:1px solid transparent;background:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2012%2012%22%3E%3Cellipse%20cx%3D%226%22%20cy%3D%226%22%20rx%3D%225.3%22%20ry%3D%225.1%22%20fill%3D%22none%22%20stroke%3D%22%23555555%22%20stroke-width%3D%220.45%22%2F%3E%3C%2Fsvg%3E") center/100% 100% no-repeat;border-radius:48% 52% 49% 46%;font-size:.82em;vertical-align:baseline;margin-left:1px}
 #final-sheet .trap-label{font-weight:400}
 #final-sheet .hedge-sketch{display:block;width:100%;height:74px;object-fit:contain;margin:2px 0}
 
